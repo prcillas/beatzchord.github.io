@@ -1,1 +1,1 @@
-# beatzchord.github.io
+# github.io
